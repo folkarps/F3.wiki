@@ -13,7 +13,7 @@ The component will only run on fireteams with a fireteam leader, as identified b
 
 Any unit containing any of the _leaders strings will be identified as a fireteam leader.
 
-### Changing Unit Color Teams
+## Changing Unit Color Teams
 
 Color teams can also be changed by editing the following lines:
 
@@ -26,7 +26,7 @@ Color teams can also be changed by editing the following lines:
 
 Again, units containing any of the strings in each array will be assigned to that color team. For example, if _red is set to ["redteam"], a unit named "a_redteam_member" will automatically be assigned to the red color team if he is in a fireteam with a fireteam leader.
 
-### Disabling Component
+## Disabling Component
 
 This component can be disabled by commenting out the following line in init.sqf:
 
