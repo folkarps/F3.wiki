@@ -7,12 +7,6 @@
 
 The Color Team Component automatically assigns individual units in a fireteam to color teams based on unit variable names. By default, this splits fireteams into two color teams: a cover-focused Blue team consisting of the fireteam leader and autoriflemen, and an assault-focused Red team consisting of the AT man and riflemen.
 
-The component will only run on fireteams with a fireteam leader, as identified by unit variables. By default, the variable name format for fireteam leaders is "Unit\<SIDENAME\>_\<GROUPNAME\>_FTL" (eg. "UnitNATO_A1_FTL"). This can be changed by changing the following line in f_setTeamColours.sqf:
-
-    private _leaders = ["_FTL"];
-
-Any unit containing any of the _leaders strings will be identified as a fireteam leader.
-
 ## Changing Unit Color Teams
 
 Color teams can also be changed by editing the following lines:
@@ -24,7 +18,15 @@ Color teams can also be changed by editing the following lines:
     private _yellow = [];
     private _green = [];
 
-Again, units containing any of the strings in each array will be assigned to that color team. For example, if _red is set to ["redteam"], a unit named "a_redteam_member" will automatically be assigned to the red color team if he is in a fireteam with a fireteam leader.
+Units containing any of the strings in each array will be assigned to that color team. For example, if `_red = ["redteam"]`, a unit named "a_redteam_member" will automatically be assigned to the red color team if he is in a fireteam with a fireteam leader.
+
+### Changing Fireteam Leaders
+
+The component will only run on fireteams with a fireteam leader, as identified by unit variables. By default, the variable name format for fireteam leaders is "Unit\<SIDENAME\>_\<GROUPNAME\>_FTL" (eg. "UnitNATO_A1_FTL"). This can be changed by changing the following line in f_setTeamColours.sqf:
+
+    private _leaders = ["_FTL"];
+
+Any unit containing any of the _leaders strings will be identified as a fireteam leader.
 
 ## Disabling Component
 
