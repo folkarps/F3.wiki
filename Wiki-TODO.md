@@ -4,7 +4,7 @@ This page keeps track of the development of the FA3 wiki.
 
 **NOT STARTED** - **IN PROGRESS** - DONE
 
-FA3 Component Page Template - **NOT STARTED**
+[[FA3 Component Page Template|FA3-Component-Page-Template]] - DONE
 
 **Tutorials**
 * Making a Cooperative Mission With F3 - **NOT STARTED**
