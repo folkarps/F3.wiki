@@ -29,7 +29,7 @@ FA3 Component Page Template - **NOT STARTED**
 * Remove Body - **NOT STARTED**
 * Safe Start - **NOT STARTED**
 * Group ID - **NOT STARTED**
-* Color Teams - **NOT STARTED**
+* [[Color Teams|Color-Teams]] - DONE
 * AI Skill - **NOT STARTED**
 * Spectator - **NOT STARTED**
 * Zeus Support - **NOT STARTED**
