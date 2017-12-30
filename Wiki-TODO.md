@@ -23,7 +23,7 @@ FA3 Component Page Template - **NOT STARTED**
 * Map Click Teleport - **NOT STARTED**
 * Medical Support/Revive/whatever we're calling this - **NOT STARTED**
 * Mission Conditions - **NOT STARTED**
-* Multiplayer Ending Controller - **NOT STARTED**
+* [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]] - DONE
 * Nametags - **NOT STARTED**
 * Premount - **NOT STARTED**
 * Remove Body - **NOT STARTED**
