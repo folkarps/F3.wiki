@@ -17,7 +17,7 @@
 * [[Remove Body|Remove-Body]]
 * [[Safe Start|Safe-Start]]
 * [[Group ID|Group-ID]]
-* [[[[Color Teams|Color-Teams]]
+* [[Color Teams|Color-Teams]]
 * [[AI Skill|AI-Skill]]
 * [[Spectator|Spectator]]
 * [[Zeus Support|Zeus-Support]]
