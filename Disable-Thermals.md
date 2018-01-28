@@ -1,20 +1,27 @@
 |||
 | --- | --- |
-| File location | (link to file/directory) |
-| Enabled by default? | (Yes, no) |
-| Enable/Disable in | (init.sqf, description.ext, somewhere else) |
-| Runs on | (Server, client, server/client) |
+| File location | f/disableThermals/fn_disableThermals.sqf |
+| Enabled by default? | Yes |
+| Enable/Disable in | init.sqf |
+| Runs on | server/client |
 
-\<INSERT BASIC DESCRIPTION HERE\>
+The Disable Thermals Component disables thermals for all vehicles (that exist when the mission starts) by default.
+A list of vehicle types or objects can be provided for excluding them so that these types/objects can keep their thermals.
 
-## This is a section header
+## Usage
 
-section text
+To exclude some vehicles or vehicle types from this component, call the function f_fnc_disableThermals with a parameter instead. This function takes one argument: An array/list of vehicle types (string) and/or object names (object). For example:
 
-### This is a subsection header
+```sqf
+[] spawn f_fnc_disableThermals; // Disable thermals on all vehicles (default)
+//or
+[[UnitName1, "UnitClass1"]] spawn f_fnc_disableThermals; //Disable thermals on all vehicles expect for UnitName1 and for all vehicles of the type UnitClass1.
+```
 
-subsection text
+### Disabling Component
 
-## This is another section header
+This component can be disabled by commenting out the following line in init.sqf:
 
-another section text
+```sqf
+[] spawn f_fnc_disableThermals;
+```
