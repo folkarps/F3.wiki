@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | f\setTeamColours\f_setTeamColours.sqf |
+| File location | [f\setTeamColours\f_setTeamColours.sqf](../blob/master/f/setTeamColours/f_setTeamColours.sqf) |
 | Enabled by default? | Yes |
 | Enable/Disable in | init.sqf |
 | Runs on | Client |
