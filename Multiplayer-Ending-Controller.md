@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | f\mpEnd |
+| File location | [f\mpEnd](../tree/master/f/mpEnd/) |
 | Enabled by default? | N/A |
 | Enable/Disable in | N/A |
 | Runs on | Server |
