@@ -30,7 +30,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Remove Body|Remove-Body]] - **NOT STARTED**
 * [[Safe Start|Safe-Start]] - **NOT STARTED**
 * [[Group ID|Group-ID]] - **NOT STARTED**
-* [[[[Color Teams|Color-Teams]] - DONE
+* [[Color Teams|Color-Teams]] - DONE
 * [[AI Skill|AI-Skill]] - **NOT STARTED**
 * [[Spectator|Spectator]] - **NOT STARTED**
 * [[Zeus Support|Zeus-Support]] - **NOT STARTED**
