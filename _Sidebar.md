@@ -2,6 +2,7 @@
 
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
 * [[Color Teams|Color-Teams]]
+* [[Disable Thermals|Disable-Thermals]]
 
 ### Dev Stuff
 
