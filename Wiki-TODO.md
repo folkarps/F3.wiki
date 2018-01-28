@@ -17,7 +17,7 @@ Remember to add pages to the sidebar when you're done!
 * Authorized Crew Check - **NOT STARTED**
 * Briefing - **NOT STARTED**
 * Casualties Cap - **NOT STARTED**
-* Disable Thermals - **NOT STARTED**
+* [[Disable Thermals|Disable-Thermals]] - *IN PROGRESS*
 * Dynamic View Distance - **NOT STARTED**
 * Group and Fireteam Markers - **NOT STARTED**
 * Group Join - **NOT STARTED**
