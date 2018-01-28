@@ -13,24 +13,24 @@ Remember to add pages to the sidebar when you're done!
 * [[Pre-Upload Checklist|Pre-upload-checklist]] - *IN PROGRESS*
 
 **FA3 Components**
-* Assign Gear - **NOT STARTED**
-* Authorized Crew Check - **NOT STARTED**
-* Briefing - **NOT STARTED**
-* Casualties Cap - **NOT STARTED**
-* [[Disable Thermals|Disable-Thermals]] - *IN PROGRESS*
-* Dynamic View Distance - **NOT STARTED**
-* Group and Fireteam Markers - **NOT STARTED**
-* Group Join - **NOT STARTED**
-* Map Click Teleport - **NOT STARTED**
-* Medical Support/Revive/whatever we're calling this - **NOT STARTED**
-* Mission Conditions - **NOT STARTED**
+* [[Assign Gear|Assign-Gear]] - **NOT STARTED**
+* [[Authorized Crew Check|Authorized-Crew-Check]] - **NOT STARTED**
+* [[Briefing|Briefing]] - **NOT STARTED**
+* [[Casualties Cap|Casualties-Cap]] - **NOT STARTED**
+* [[Disable Thermals|Disable-Thermals]] - DONE
+* [[Dynamic View Distance|Dynamic-View-Distance]] - **NOT STARTED**
+* [[Group and Fireteam Markers|Group-and-Fireteam-Markers]] - **NOT STARTED**
+* [[Group Join|Group-Join]] - **NOT STARTED**
+* [[Map Click Teleport|Map-Click-Teleport]] - **NOT STARTED**
+* [[Medical Support/Revive/whatever we're calling this|Medical]] - **NOT STARTED**
+* [[Mission Conditions|Mission-Conditions]] - **NOT STARTED**
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]] - DONE
-* Nametags - **NOT STARTED**
-* Premount - **NOT STARTED**
-* Remove Body - **NOT STARTED**
-* Safe Start - **NOT STARTED**
-* Group ID - **NOT STARTED**
-* [[Color Teams|Color-Teams]] - DONE
-* AI Skill - **NOT STARTED**
-* Spectator - **NOT STARTED**
-* Zeus Support - **NOT STARTED**
+* [[Nametags|Nametags]] - **NOT STARTED**
+* [[Premount|Premount]] - **NOT STARTED**
+* [[Remove Body|Remove-Body]] - **NOT STARTED**
+* [[Safe Start|Safe-Start]] - **NOT STARTED**
+* [[Group ID|Group-ID]] - **NOT STARTED**
+* [[[[Color Teams|Color-Teams]] - DONE
+* [[AI Skill|AI-Skill]] - **NOT STARTED**
+* [[Spectator|Spectator]] - **NOT STARTED**
+* [[Zeus Support|Zeus-Support]] - **NOT STARTED**
