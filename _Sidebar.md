@@ -1,29 +1,26 @@
 ### FA3 Components
 
-* [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
-* [[Color Teams|Color-Teams]]
+* [[Assign Gear|Assign-Gear]]
+* [[Authorized Crew Check|Authorized-Crew-Check]]
+* [[Briefing|Briefing]]
+* [[Casualties Cap|Casualties-Cap]]
 * [[Disable Thermals|Disable-Thermals]]
-* [[Assign Gear|Assign-Gear]] - **NOT STARTED**
-* [[Authorized Crew Check|Authorized-Crew-Check]] - **NOT STARTED**
-* [[Briefing|Briefing]] - **NOT STARTED**
-* [[Casualties Cap|Casualties-Cap]] - **NOT STARTED**
-* [[Disable Thermals|Disable-Thermals]] - DONE
-* [[Dynamic View Distance|Dynamic-View-Distance]] - **NOT STARTED**
-* [[Group and Fireteam Markers|Group-and-Fireteam-Markers]] - **NOT STARTED**
-* [[Group Join|Group-Join]] - **NOT STARTED**
-* [[Map Click Teleport|Map-Click-Teleport]] - **NOT STARTED**
-* [[Medical Support/Revive/whatever we're calling this|Medical]] - **NOT STARTED**
-* [[Mission Conditions|Mission-Conditions]] - **NOT STARTED**
-* [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]] - DONE
-* [[Nametags|Nametags]] - **NOT STARTED**
-* [[Premount|Premount]] - **NOT STARTED**
-* [[Remove Body|Remove-Body]] - **NOT STARTED**
-* [[Safe Start|Safe-Start]] - **NOT STARTED**
-* [[Group ID|Group-ID]] - **NOT STARTED**
-* [[Color Teams|Color-Teams]] - DONE
-* [[AI Skill|AI-Skill]] - **NOT STARTED**
-* [[Spectator|Spectator]] - **NOT STARTED**
-* [[Zeus Support|Zeus-Support]] - **NOT STARTED**
+* [[Dynamic View Distance|Dynamic-View-Distance]]
+* [[Group and Fireteam Markers|Group-and-Fireteam-Markers]]
+* [[Group Join|Group-Join]]
+* [[Map Click Teleport|Map-Click-Teleport]]
+* [[Medical Support/Revive/whatever we're calling this|Medical]]
+* [[Mission Conditions|Mission-Conditions]]
+* [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
+* [[Nametags|Nametags]]
+* [[Premount|Premount]]
+* [[Remove Body|Remove-Body]]
+* [[Safe Start|Safe-Start]]
+* [[Group ID|Group-ID]]
+* [[[[Color Teams|Color-Teams]]
+* [[AI Skill|AI-Skill]]
+* [[Spectator|Spectator]]
+* [[Zeus Support|Zeus-Support]]
 
 ### Dev Stuff
 
