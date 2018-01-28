@@ -23,7 +23,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Group Join|Group-Join]] - **NOT STARTED**
 * [[Map Click Teleport|Map-Click-Teleport]] - **NOT STARTED**
 * [[Medical Support/Revive/whatever we're calling this|Medical]] - **NOT STARTED**
-* [[Mission Conditions|Mission-Conditions]] - **NOT STARTED**
+* [[Mission Conditions|Mission-Conditions]] - DONE
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]] - DONE
 * [[Nametags|Nametags]] - **NOT STARTED**
 * [[Premount|Premount]] - **NOT STARTED**
