@@ -9,7 +9,7 @@
 * [[Group and Fireteam Markers|Group-and-Fireteam-Markers]]
 * [[Group Join|Group-Join]]
 * [[Map Click Teleport|Map-Click-Teleport]]
-* [[Medical Support/Revive/whatever we're calling this|Medical]]
+* [[Medical System|Medical]]
 * [[Mission Conditions|Mission-Conditions]]
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
 * [[Nametags|Nametags]]
