@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | f/disableThermals/fn_disableThermals.sqf |
+| File location | [f/disableThermals/fn_disableThermals.sqf](https://github.com/Raptoer/F3/blob/master/f/disableThermals/fn_disableThermals.sqf) |
 | Enabled by default? | Yes |
 | Enable/Disable in | init.sqf |
 | Runs on | server/client |
