@@ -18,7 +18,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Briefing|Briefing]] - **NOT STARTED**
 * [[Casualties Cap|Casualties-Cap]] - **NOT STARTED**
 * [[Disable Thermals|Disable-Thermals]] - DONE
-* [[Dynamic View Distance|Dynamic-View-Distance]] - **NOT STARTED**
+* [[Dynamic View Distance|Dynamic-View-Distance]] - *IN PROGRESS*
 * [[Group and Fireteam Markers|Group-and-Fireteam-Markers]] - **NOT STARTED**
 * [[Group Join|Group-Join]] - **NOT STARTED**
 * [[Map Click Teleport|Map-Click-Teleport]] - **NOT STARTED**
