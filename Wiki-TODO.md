@@ -32,7 +32,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Nametags|Nametags]] - **NOT STARTED**
 * [[Premount|Premount]] - **NOT STARTED**
 * [[Remove Body|Remove-Body]] - **NOT STARTED**
-* [[Safe Start|Safe-Start]] - *IN PROGRESS*
+* [[Safe Start|Safe-Start]] - DONE
 * [[Group ID|Group-ID]] - **NOT STARTED**
 * [[Color Teams|Color-Teams]] - DONE
 * [[AI Skill|AI-Skill]] - **NOT STARTED**
