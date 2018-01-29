@@ -6,6 +6,10 @@ Remember to add pages to the sidebar when you're done!
 
 [[FA3 Component Page Template|FA3-Component-Page-Template]] - DONE
 
+**Mission fundamentals**
+* [[Naming your mission|Naming-Mission]] - **NOT STARTED**
+* [[Basic Mission Settings (In-Editor and in description.ext) (gamemode, number of players, loading screen) |Basic-Mission-Settings]] - **NOT STARTED**
+
 **Tutorials**
 * Making a Cooperative Mission With F3 - **NOT STARTED**
 * Making an Adversarial Mission With F3 - **NOT STARTED**
