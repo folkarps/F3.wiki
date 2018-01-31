@@ -7,7 +7,7 @@
 
 The AI's skill setting is defined by various 'sub-skills' - such as endurance or accuracy - which cannot be set in the editor directly. Depending on the mission maker's preference they might prefer AI to be smart and reactive but less precise. The AI Skill Selector component allows mission makers to both set a standard skill level for the AI and tweak the various sub-skills. 
 
-** Disabling the AI Skill Selector
+## Disabling the AI Skill Selector
 
 Open the file `init.sqf` and look for the following line: 
 ```sqf
