@@ -7,41 +7,6 @@
 
 The AI's skill setting is defined by various 'sub-skills' - such as endurance or accuracy - which cannot be set in the editor directly. Depending on the mission maker's preference they might prefer AI to be smart and reactive but less precise. The AI Skill Selector component allows mission makers to both set a standard skill level for the AI and tweak the various sub-skills. 
 
-## Disabling the AI Skill Selector
-
-Open the file `init.sqf` and look for the following line: 
-```sqf
-[] execVM "f\setAISKill\f_setAISkill.sqf";
-```
-and change it to:
-```sqf
-//[] execVM "f\setAISKill\f_setAISkill.sqf";
-```
-
-Open the file `description.ext` and look for the code segment entitled: 
-```sqf
-// F3 - AI Skill Selector
-```
-Comment out the classes `f_param_AISkill_BLUFOR`, `f_param_AISkill_OPFOR`, and `f_param_AISkill_INDP` like this:
-```sqf
-/*
-class f_param_AISkill_BLUFOR
-{
-	...
-};
-
-class f_param_AISkill_OPFOR
-{
-	...
-};
-
-class f_param_AISkill_INDP
-{
-	...
-};
-*/
-```
-
 ## Usage
 
 By default, the following AI skill options are available for each side:
@@ -135,6 +100,41 @@ To enable support for a **pre-placed ZEUS**, add the following line of code to t
 this addEventHandler ['CuratorObjectPlaced',{{[_x] call f_fnc_setAISkill;} forEach crew(_this select 1)}];
 ```
 Note: The skill-level for the unit's side needs to be set in the parameters and `f_setAISkill.sqf` needs to have run once. 
+
+## Disabling the AI Skill Selector
+
+Open the file `init.sqf` and look for the following line: 
+```sqf
+[] execVM "f\setAISKill\f_setAISkill.sqf";
+```
+and change it to:
+```sqf
+//[] execVM "f\setAISKill\f_setAISkill.sqf";
+```
+
+Open the file `description.ext` and look for the code segment entitled: 
+```sqf
+// F3 - AI Skill Selector
+```
+Comment out the classes `f_param_AISkill_BLUFOR`, `f_param_AISkill_OPFOR`, and `f_param_AISkill_INDP` like this:
+```sqf
+/*
+class f_param_AISkill_BLUFOR
+{
+	...
+};
+
+class f_param_AISkill_OPFOR
+{
+	...
+};
+
+class f_param_AISkill_INDP
+{
+	...
+};
+*/
+```
 
 ## Tips
 
