@@ -105,5 +105,44 @@ If for example you want the majority of your AI to have 'medium' skill but want 
 
 The second parameter dictates the multiplicator used for the skill-values, in this example it is identical to the one which is used by the `super` skill level. The AI's skill will be set with this level and ignored by `f_setAISkill.sqf`. 
 
+## Setting the skill of dynamically generated units
 
+To save processing resources this script does not periodically check for spawned units to update their skill level. However, it does flag all units that were already processed. To affect newly created units you can have several options: 
 
+**Option 1: Scan all present units and update new ones**
+
+Run this command on the server:
+```sqf
+[] execVM "f\setAISkill\f_setAISkill.sqf";
+```
+This will loop through all units in the mission and process those which skill was not modified yet.
+
+**Option 2: Update specific list of units**
+
+Run this command on the server:
+```sqf
+[unit1,unit2,unit3,unit4] execVM "f\setAISkill\f_setAISkill.sqf";
+```
+If you're able to create an array of all newly spawned units you can pass it to the script. This will save some processing power as the script will only loop through those units instead of checking every existing unit.
+You can also use this for individual units by passing `[unitname]` instead.
+
+## Using Zeus in conjunction with F3 AI Skill Selector
+
+A curator created by `f_fnc_zeusInit` (such as through the Admin briefing will automatically detect if the AI Skill Selector is active and use it to set the skills of newly created units.
+
+To enable support for a **pre-placed ZEUS**, add the following line of code to the editor-placed game master module:
+```sqf
+this addEventHandler ['CuratorObjectPlaced',{{[_x] call f_fnc_setAISkill;} forEach crew(_this select 1)}];
+```
+Note: The skill-level for the unit's side needs to be set in the parameters and `f_setAISkill.sqf` needs to have run once. 
+
+## Tips
+
+* Keep in mind that skill levels are also affected by the [precision and skill values set in your game difficulty and the server.cfg](https://community.bistudio.com/wiki/Category:AI). At Folk ARPS we have found settings of 0.35/0.85 for our server to provide a balanced experiencing with medium and high level AI.
+
+* You don't need to enable all three blocks in the file description.ext.', just the block(s) of the side(s) which you need to control.
+
+* If you want a editor placed unit to be ignored by the AI Skill Selector component and use the skill slider value instead, put this code in its init:
+```sqf
+this setVariable ["f_setAISkill",true];
+```
