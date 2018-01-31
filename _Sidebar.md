@@ -6,6 +6,7 @@
 * [[Casualties Cap|Casualties-Cap]]
 * [[Disable Thermals|Disable-Thermals]]
 * [[Dynamic View Distance|Dynamic-View-Distance]]
+* [[E & E Check|EandEcheck]]
 * [[Group and Fireteam Markers|Group-and-Fireteam-Markers]]
 * [[Group Join|Group-Join]]
 * [[Map Click Teleport|Map-Click-Teleport]]
