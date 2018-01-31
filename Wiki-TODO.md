@@ -23,6 +23,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Casualties Cap|Casualties-Cap]] - **NOT STARTED**
 * [[Disable Thermals|Disable-Thermals]] - DONE
 * [[Dynamic View Distance|Dynamic-View-Distance]] - DONE
+* [[E & E Check|EandEcheck]] - **NOT STARTED**
 * [[Group and Fireteam Markers|Group-and-Fireteam-Markers]] - **NOT STARTED**
 * [[Group Join|Group-Join]] - **NOT STARTED**
 * [[Map Click Teleport|Map-Click-Teleport]] - **NOT STARTED**
