@@ -9,6 +9,8 @@ In certain type of missions (e.g. a convoy ambush) it might be preferable to not
 
 Additionally, this component can serve to conduct easier testing on a local machine, where the mission maker will often want to observe the action from different locations. 
 
+When activated, the component adds an action named `Teleport` or `HALO` to the player's action menu.
+
 ## How to activate
 
 Open the file `init.sqf` and look for the code segment entitled:
@@ -59,11 +61,8 @@ The component can be used to deploy units in a HALO insertion instead of a telep
 f_var_mapClickTeleport_Height = 0;
 ```
 Change the value from 0 to any higher number, though a minimum of 400 is recommended. The unit(s) will be deployed at the given height and automatically equipped with a parachute. If the unit(s) had a backpack before it will be restored upon landing.
-How to use
 
-To use the component select the Teleport action in your action menu and follow the on-screen instructions.
-
-### Tips
+## Tips
 
  * This is a great tool for scouting our mission locations in the editor!
  * If a unit is in a vehicle, the vehicle will be teleported instead; the crew and passengers will remain inside the vehicle and are teleported with it.
