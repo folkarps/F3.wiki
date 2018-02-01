@@ -18,7 +18,7 @@ Remember to add pages to the sidebar when you're done!
 
 **Tips**
 * Useful code snippets? - **NOT STARTED**
-* ASR AI Tweaks? - **NOT STARTED**
+* ASR AI Tweaks? (e.g. asr_ai3_main_radiorange) - **NOT STARTED**
 
 **FA3 Components**
 * [[Assign Gear|Assign-Gear]] - **NOT STARTED**
