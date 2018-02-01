@@ -42,4 +42,4 @@ Remember to add pages to the sidebar when you're done!
 * [[Color Teams|Color-Teams]] - DONE
 * [[AI Skill|AI-Skill]] - DONE
 * [[Spectator|Spectator]] - DONE
-* [[Zeus Support|Zeus-Support]] - **NOT STARTED**
+* [[Zeus Support|Zeus-Support]] - DONE
