@@ -22,7 +22,7 @@ Remember to add pages to the sidebar when you're done!
 
 **FA3 Components**
 * [[Assign Gear|Assign-Gear]] - **NOT STARTED**
-* [[Authorized Crew Check|Authorized-Crew-Check]] - **NOT STARTED**
+* [[Authorized Crew Check|Authorized-Crew-Check]] - DONE
 * [[Briefing|Briefing]] - **NOT STARTED**
 * [[Casualties Cap|Casualties-Cap]] - DONE
 * [[Disable Thermals|Disable-Thermals]] - DONE
