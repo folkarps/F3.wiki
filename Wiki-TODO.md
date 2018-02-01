@@ -24,7 +24,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Assign Gear|Assign-Gear]] - **NOT STARTED**
 * [[Authorized Crew Check|Authorized-Crew-Check]] - **NOT STARTED**
 * [[Briefing|Briefing]] - **NOT STARTED**
-* [[Casualties Cap|Casualties-Cap]] - **NOT STARTED**
+* [[Casualties Cap|Casualties-Cap]] - DONE
 * [[Disable Thermals|Disable-Thermals]] - DONE
 * [[Dynamic View Distance|Dynamic-View-Distance]] - DONE
 * [[E & E Check|EandEcheck]] - **NOT STARTED**
