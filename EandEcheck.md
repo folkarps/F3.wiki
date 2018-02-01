@@ -43,8 +43,8 @@ or `["Grp1","Grp2"]` with a list of group or unit names as strings,
 | 1 | _obj                    | string           | Marker Name |
 |   |                         | variable         | Object Name |
 | 2 | _safeDistance           | number           | Maximum distance in metres to the `_obj`<br> units have to be, to be considered safe. |
-| 3 | _end                    | Number           | Ending number to be triggered |
-|   |                         | Code             | Code to be executed |
+| 3 | _end                    | number           | Ending number to be triggered |
+|   |                         | code             | Code to be executed |
 | 4 | _playersonly (optional) | boolean          | When `true`, only playable units are considered when a `side` was passed. (default = `true`) |
 
 #### Examples
