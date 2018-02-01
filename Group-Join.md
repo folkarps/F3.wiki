@@ -28,9 +28,9 @@ and change it to:
 
 `f\groupJoin\f_groupJoinAction.sqf` only takes a single paramater:
 
-| # | Name | Type | Description |
-|-|-|-|-|
-| 0 | _allowDifferentSide | boolean | Allow joining groups from other sides. (Default = false) |
+| # | Name | Type | Default | Description |
+|-|-|-|-|-|
+| 0 | _allowDifferentSide | boolean | false | Allow joining groups from other sides |
 
 ## Usage
 
