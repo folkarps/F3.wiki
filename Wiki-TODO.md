@@ -16,6 +16,10 @@ Remember to add pages to the sidebar when you're done!
 * Creating a New Faction With F3 Assign Gear - **NOT STARTED**
 * [[Pre-Upload Checklist|Pre-upload-checklist]] - *IN PROGRESS*
 
+**Tips**
+* Useful code snippets? - **NOT STARTED**
+* ASR AI Tweaks? - **NOT STARTED**
+
 **FA3 Components**
 * [[Assign Gear|Assign-Gear]] - **NOT STARTED**
 * [[Authorized Crew Check|Authorized-Crew-Check]] - **NOT STARTED**
