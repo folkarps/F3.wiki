@@ -36,13 +36,14 @@ or `["Grp1","Grp2"]` with a list of group or unit names as strings,
 `f\EandEcheck\f_EandECheckLoop.sqf` accepts the following parameters:
 
 
-| # | name                    | description |
-|-|-|-|
-| 0 | _objects                | side or array of unit/group names |
-| 1 | _obj                    | Marker Name as String or Object Name |
-| 2 | _safeDistance           | Number. Maximum distance in metres to the `_obj`<br> units have to be, to be considered safe. |
-| 3 | _end                    | Ending number to be triggered or code to be executed |
-| 4 | _playersonly (optional) | When `true`, only playable units are considered when a `side` was passed. (default = `true`) |
+| # | name                    | type | description |
+|-|-|-|-|
+| 0 | _objects                | side | side of units |
+|   |                         | array of strings | group names |
+| 1 | _obj                    || Marker Name as String or Object Name |
+| 2 | _safeDistance           || Number. Maximum distance in metres to the `_obj`<br> units have to be, to be considered safe. |
+| 3 | _end                    || Ending number to be triggered or code to be executed |
+| 4 | _playersonly (optional) || When `true`, only playable units are considered when a `side` was passed. (default = `true`) |
 
 #### Examples
 
