@@ -15,7 +15,7 @@
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
 * [[Nametags|Nametags]]
 * [[Premount|Premount]]
-* [[Remove Body|Remove-Body]]
+* [[Remove Body|Automatic-Body-Removal]]
 * [[Safe Start|Safe-Start]]
 * [[Group ID|Group-ID]]
 * [[Color Teams|Color-Teams]]
