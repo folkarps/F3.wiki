@@ -15,7 +15,7 @@ For example, to mount `MyGroup1` and `MyGroup2` into `MyTruck1` you would use th
 [[MyTruck1],["MyGroup1","MyGroup2"]] call f_fnc_mountGroups;  
 ```
 
-Alternatively you could also have a Game Logic object, which is synchronized with `MyTruck1`, and has the following code in its init field:
+Alternatively you could also have a Game Logic object, which is [synchronized](https://community.bistudio.com/wiki/synchronizedObjects) with `MyTruck1`, and has the following code in its init field:
 ```sqf
 [[synchronizedObjects this],["MyGroup1","MyGroup2"]] call f_fnc_mountGroups;  
 ```
@@ -70,4 +70,4 @@ For example, to mount units from MyGroup1 and MyGroup2 into only the cargo seats
 
 * The component does not put units into locked vehicles and positions.
 * This component will only be able to put players into vehicles before the mission has started.
-
+* When using [`synchronizedObjects`](https://community.bistudio.com/wiki/synchronizedObjects), the order of the synchronisations in which they were placed in the editor is used. So the first synchronized vehicle will be the first to be filled.
