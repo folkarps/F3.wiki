@@ -22,13 +22,15 @@ To trigger ending #1 when all BLUFOR units in groups with playable leaders are d
 
 `f\casualtiesCap\f_CasualtiesCapCheck.sqf` Takes the following arguments:
 
-| # | name | description |
-|-|-|-|
-| 0 | groups or side | [side](https://community.bistudio.com/wiki/Side) or array of groupnames as strings. (e.g. ["MyGrp1","MyGrp2"]) |
-| 1 | percentage | Number. What percentage of units must be dead before the ending is triggered |
-| 2 | ending | Number/Code. Which ending will be executed. Can also be code. |
-| 3 | onlyPlayers (optional) | `true`/`false`. If only groups with a playable leader slot will be included (default is true) |
-| 4 | faction (optional) | Array. Which [faction(s)](https://community.bistudio.com/wiki/faction) to filter for if the first variable is a side  (e.g. ["blu_f"]) |
+| # | name | type | description |
+|-|-|-|-|
+| 0 | groups or side | [Side](https://community.bistudio.com/wiki/Side) | Side to check. |
+|   |                | Array | Array of groupnames as strings. (e.g. ["MyGrp1","MyGrp2"]) |
+| 1 | percentage | Number | What percentage of units must be dead before the ending is triggered |
+| 2 | ending | Number | Which ending will be executed. |
+|   |        | Code   | Code to be executed. |
+| 3 | onlyPlayers (optional) | Boolean | If only groups with a playable leader slot will be included (default is true) |
+| 4 | faction (optional) | Array | Which [faction(s)](https://community.bistudio.com/wiki/faction) to filter for if the first variable is a side  (e.g. ["blu_f"]) |
 
 #### Examples
 
