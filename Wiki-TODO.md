@@ -35,7 +35,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Mission Conditions|Mission-Conditions]] - DONE
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]] - DONE
 * [[Nametags|Nametags]] - **NOT STARTED**
-* [[Premount|Premount]] - **NOT STARTED**
+* [[Premount|Premount]] - DONE
 * [[Remove Body|Automatic-Body-Removal]] - DONE
 * [[Safe Start|Safe-Start]] - DONE
 * [[Group ID|Group-ID]] - **NOT STARTED**
