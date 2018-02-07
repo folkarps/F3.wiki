@@ -25,3 +25,7 @@ This component can be disabled by commenting out the following line in init.sqf:
 ```sqf
 [] spawn f_fnc_disableThermals;
 ```
+
+## Notes
+
+* Since FA-3.5.1: Can be run multiple times (e.g. once some/all ai vehicles have been spawned) to also disable thermals on spawned vehicles. The same parameters will have to be provided in all successive calls to prevent disabling thermals on previously excluded objects/types.
