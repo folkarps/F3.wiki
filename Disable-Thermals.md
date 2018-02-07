@@ -20,7 +20,7 @@ To exclude some vehicles or vehicle types from this component, call the function
 
 ### Disabling Component
 
-This component can be disabled by commenting out the following line in init.sqf:
+This component can be disabled by commenting out (adding `//` at the beginning of the line) the following line in init.sqf:
 
 ```sqf
 [] spawn f_fnc_disableThermals;
