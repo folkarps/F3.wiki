@@ -38,7 +38,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Premount|Premount]] - DONE
 * [[Remove Body|Automatic-Body-Removal]] - DONE
 * [[Safe Start|Safe-Start]] - DONE
-* [[Group ID|Group-ID]] - **NOT STARTED**
+* [[Group ID|Group-ID]] - DONE
 * [[Color Teams|Color-Teams]] - DONE
 * [[AI Skill|AI-Skill]] - DONE
 * [[Spectator|Spectator]] - DONE
