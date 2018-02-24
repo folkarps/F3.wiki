@@ -61,7 +61,7 @@ f_var_civAI = independent;
 By default, the component is configured so that the skill setting for the `Independent` side will govern the skill setting of civilian units. 
 You can change change by choosing `west` for BLUFOR, `east` for OPFOR, or `independent` for INDEPENDENT.
 
-*** Enforcing a skill level for individual units
+### Enforcing a skill level for individual units
 
 If for example you want the majority of your AI to have 'medium' skill but want to enforce 'super' skill on a specific group of units, put this in the unit init: 
 ```sqf
