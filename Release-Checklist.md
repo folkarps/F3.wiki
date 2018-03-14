@@ -1,0 +1,10 @@
+- [ ] Test on dev!
+- [ ] Update version number in description.ext and README.md
+- [ ] Merge to master
+- [ ] Create draft release
+- [ ] Create and attach release template zip
+- [ ] Create and attach patch from last tag
+- [ ] Create and attach manual patch zip
+- [ ] Release!
+- [ ] Update forum post (http://www.folkarps.com/forum/viewtopic.php?f=44&t=993)
+- [ ] Announce on Discord
