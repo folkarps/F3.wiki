@@ -7,4 +7,5 @@
 - [ ] Create and attach manual patch zip
 - [ ] Release!
 - [ ] Update forum post (http://www.folkarps.com/forum/viewtopic.php?f=44&t=993)
+- [ ] Update FAMDB to support the new version
 - [ ] Announce on Discord
