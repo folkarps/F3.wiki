@@ -3,6 +3,7 @@
 - [ ] Merge to master
 - [ ] Create draft release
 - [ ] Create and attach release template zip
+      (+ Make sure the directory name only has one `.` directly before the map name)
 - [ ] Create and attach patch from last tag
 - [ ] Create and attach manual patch zip
 - [ ] Release!
