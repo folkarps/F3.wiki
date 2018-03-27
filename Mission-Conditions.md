@@ -24,6 +24,7 @@ By default, the following time of day options are available:
 | 5 | Evening |
 | 6 | Dusk |
 | 7 | Night |
+| 8 | Use mission setting |
 
 | Option | Weather |
 | --- | --- |
