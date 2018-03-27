@@ -156,5 +156,9 @@ Delete or comment everything from the above line (including the line itself), to
 ```sqf
 // ===================================================================
 ```
+Open the file `init.sqf` and comment out the following line:
+```sqf
+f_script_setMissionConditions = [] execVM "f\missionConditions\f_setMissionConditions.sqf";
+```
 
 When disabling this component, the mission conditions that are set in the editor will be used.
