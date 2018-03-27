@@ -53,14 +53,6 @@ By default, the following time of day options are available:
 | 2 | Heavy Wind |
 | 4 | Use mission setting (default) |
 
-## Default selections
-| Condition | Default |
-| --- | --- |
-| Time of Day | Afternoon |
-| Weather | Clear |
-| Override Fog | Use mission setting |
-| Override Wind | Use mission setting |
-
 ## Changing the default selections
 
 Open the file description.ext, look for the following lines, and change the value of `default` to the desired option number (see table above). 
