@@ -44,22 +44,22 @@ By default, the following time of day options are available:
 | 0 | No Fog |
 | 1 | Light Fog |
 | 2 | Heavy Fog |
-| 3 | Use default |
+| 4 | Use mission setting (default) |
 
 | Option | Wind Override |
 | --- | --- |
 | 0 | No Wind |
 | 1 | Light Wind |
 | 2 | Heavy Wind |
-| 3 | Use default (default) |
+| 4 | Use mission setting (default) |
 
 ## Default selections
 | Condition | Default |
 | --- | --- |
 | Time of Day | Afternoon |
 | Weather | Clear |
-| Override Fog | Use default |
-| Override Wind | Use default |
+| Override Fog | Use mission setting |
+| Override Wind | Use mission setting |
 
 ## Changing the default selections
 
