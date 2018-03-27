@@ -1,6 +1,7 @@
 ### FA3 Components
 
 * [[Assign Gear|Assign-Gear]]
+* [[Assign Gear AI|Assign-Gear-AI]]
 * [[Authorized Crew Check|Authorized-Crew-Check]]
 * [[Briefing|Briefing]]
 * [[Casualties Cap|Casualties-Cap]]
