@@ -21,7 +21,7 @@ Remember to add pages to the sidebar when you're done!
 * ASR AI Tweaks? (e.g. asr_ai3_main_radiorange) - **NOT STARTED**
 
 **FA3 Components**
-* [[Assign Gear|Assign-Gear]] - **NOT STARTED**
+* [[Assign Gear|Assign-Gear]] - *IN PROGRESS*
 * [[Authorized Crew Check|Authorized-Crew-Check]] - DONE
 * [[Briefing|Briefing]] - **NOT STARTED**
 * [[Casualties Cap|Casualties-Cap]] - DONE
