@@ -22,6 +22,7 @@ Remember to add pages to the sidebar when you're done!
 
 **FA3 Components**
 * [[Assign Gear|Assign-Gear]] - *IN PROGRESS*
+* [[Assign Gear AI|Assign-Gear-AI]] - **NOT STARTED**
 * [[Authorized Crew Check|Authorized-Crew-Check]] - DONE
 * [[Briefing|Briefing]] - **NOT STARTED**
 * [[Casualties Cap|Casualties-Cap]] - DONE
