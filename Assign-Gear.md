@@ -1,0 +1,185 @@
+|||
+| --- | --- |
+| File location | f\assignGear |
+| Enabled by default? | Yes |
+| Enable/Disable in | Object init |
+| Runs on | Server/Client |
+
+The assign gear component allows for quick, faction-configurable assignment of equipment to units and vehicles. The component also defines default equipment loadouts for most of the vanilla game factions, including light variants that can be enabled by mission parameter.
+
+## Usage
+
+Assignment of gear through assign gear is done through the f_fnc_assignGear function.
+
+    [unit type, unit, (faction)] call f_fnc_assignGear;
+
+For example, to equip a unit with rifleman gear, paste the following into their init field:
+
+    ["r",this] call f_fnc_assignGear;
+
+Unit types are defined in the faction-specific assign gear files. However, most of these types are the same between all factions. A list of default classes can be found [below](#assign-gear-reference).
+
+The third parameter is an optional faction parameter. By default, assign gear will give a unit equipment based on its in-game faction. By including this third parameter, you can override this behavior, for example to give a CSAT rifleman NATO gear. Faction names can be found in f\assignGear\fn_assignGear.sqf, or you can find a list of default names [below](#assign-gear-reference).
+
+In addition, in the mission parameters there is a loadout type option that can be used to swap between a standard faction loadout and a light faction loadout. The light loadouts typically feature lighter armor and lower ammo counts for a faster but weaker fighting force.
+
+## Modifying Faction Loadouts
+
+The equipment loadout for each faction is defined in a series of files in the f\assignGear folder. For example, NATO's loadouts are defined in f_assignGear_nato.sqf (the main file, which defines equipment types), f_assignGear_nato_standard.sqf (defines standard class loadouts), f_assignGear_nato_light.sqf (defines light class loadouts), and f_assignGear_nato_v.sqf (defines vehicle and ammo crate equipment).
+
+### Swapping Weapon/Equipment Types
+
+The easiest way to modify a faction's equipment is to change the kind of weapons, uniforms, and other equipment that they use. These are defined in each faction's main file (f_assignGear_factionname.sqf) as variables.
+
+For example, let's say that we want to change NATO's primary rifle from the MX to the SPAR-16. To do this, we would look in f_assignGear_nato.sqf and find the block of code that defines the _rifle variable:
+
+    // Standard Riflemen ( MMG Assistant Gunner, Assistant Automatic Rifleman, MAT Assistant Gunner, MTR Assistant Gunner, Rifleman)
+    _rifle = "arifle_MX_F";
+    _riflemag = "30Rnd_65x39_caseless_mag";
+    _riflemag_tr = "30Rnd_65x39_caseless_mag_Tracer";
+
+We would then update these with the proper weapon and magazine classnames for the SPAR-16 (these can be found in the editor, or in various online resources).
+
+    // Standard Riflemen ( MMG Assistant Gunner, Assistant Automatic Rifleman, MAT Assistant Gunner, MTR Assistant Gunner, Rifleman)
+    _rifle = "arifle_SPAR_01_blk_F";
+    _riflemag = "30Rnd_556x45_Stanag_red";
+    _riflemag_tr = "30Rnd_556x45_Stanag_Tracer_Red";
+
+This would reequip all units that use rifles from the MX to the SPAR.
+
+### Changing Weapon Attachments
+
+Weapon attachments are modified using the special _attachments and _hg_attachments variables, corresponding to the primary weapon and handgun attachments. These variables are arrays of attachment names and are defined near the top of the main f_assignGear_factionName.sqf files. Individual class loadouts can also overwrite or add on to these variables, for example to add bipods or stronger optics to support weapons like MGs and sniper rifles.
+
+To change the default attachment loadouts, simply modifying the default _attachments and _hg_attachments arrays. For example, to give units a flashlight, silencer, and a bipod, change the _attachments definition to:
+
+    _attachments = [_attach2,_silencer2,_bipod1];
+
+### Changing Uniforms
+
+Assign gear uses a special system to assign uniforms to units. By default, there is a default uniform, plus 5 special uniforms for divers, pilots, crewmen, ghillie suit snipers, and spec ops units.
+
+To change uniforms, look for the "CLOTHES AND UNIFORMS" block of code in the main f_assignGear_factionName.sqf file. This block defines clothes, helmets, goggles, and vests for each of the base uniform classes. Each slot defines an array of equipment classnames that can go in that slot; if multiple classnames are specified, one will be selected at random when gear is assigned.
+
+For example, let's look at the base uniform for NATO:
+
+    // Basic clothing
+    // The outfit-piece is randomly selected from the array for each unit
+    _baseUniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam_vest"];
+    _baseHelmet = ["H_HelmetB","H_HelmetB_grass","H_HelmetB_sand"];
+    _baseGlasses = [];
+
+    // Vests
+    _lightRig = ["V_Chestrig_khk"];
+    _standardRig = ["V_PlateCarrier2_rgr"];
+
+If we wanted to change the type of helmet and armor vest they use, we would modify the _baseHelmet, _lightRig, and _standardRig variables:
+
+    // Basic clothing
+    // The outfit-piece is randomly selected from the array for each unit
+    _baseUniform = ["U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam_vest"];
+    _baseHelmet = ["H_PilotHelmetHeli_B"]; // Heli pilot helmet
+    _baseGlasses = [];
+
+    // Vests
+    _lightRig = []; // Nothing!
+    _standardRig = ["V_TacVest_gen_F"]; // Gendarme vest
+
+Debugging tip: if you specify an invalid classname for a uniform slot, soldiers will end up with no equipment in that slot. If you end up with soldiers in their skivvies, check your uniform variables for misspelled or invalid classnames.
+
+### Modifying Class Loadouts
+
+Typically, if you're just swapping out one rifle for another, it's not necessary to modify the actual unit type loadouts yourself. However, if you want more fine-grained control over what different classes are equipped with, this can be changed in the other three faction assign gear files. f_assignGear_factionName_standard.sqf contains definition for the standard loadout, f_assignGear_factionName_light.sqf for the light loadout, and f_assignGear_factionName_v.sqf contains common resupply "loadouts" for vehicles and ammo boxes.
+
+In order to tweak loadouts, find the corresponding code block for the class you're trying to change in one of these loadout files. For example, let's say we want helicopter crewmen to carry pistols instead of SMGs. We would find the helicopter crewman codeblock: 
+
+    // Helicopter Crew Loadout:
+    case "pc":
+    {
+    	_unit addmagazines [_smgmag, 1];
+    	_unit addweapon _smg;
+    	_unit addItem _firstaid ;
+    	_unit addmagazines [_smokegrenadeblue, 3];
+    	_unit addmagazines [_smgmag, 4];
+    };
+
+We would then change this equipment code to add a pistol weapon and magazines instead of SMG ones:
+
+    // Helicopter Crew Loadout:
+    case "pc":
+    {
+    	_unit addmagazines [_pistolmag, 1];
+    	_unit addweapon _pistol;
+    	_unit addItem _firstaid ;
+    	_unit addmagazines [_smokegrenadeblue, 3];
+    	_unit addmagazines [_pistolmag, 4];
+    };
+
+We can also add new code blocks to add custom classes to the file:
+
+    // Grenade Thrower Loadout:
+    case "gt":
+    {
+        _unit addMagazines [_grenade,20];
+    };
+
+## Assign Gear Reference
+
+### Assign Gear Classes
+
+|Type|Description|
+|-|-|
+|r|Rifleman|
+|car|Carbineer|
+|smg|Submachinegunner|
+|gren|Grenadier|
+|ar|Autorifleman|
+|aar|Assistant Autorifleman|
+|rat|AT Rifleman|
+|ftl|Fire Team Leader|
+|dc|Deputy Commander/Squad Leader|
+|co|Commander|
+|jtac|JTAC|
+|m|Medic|
+|dm|Designated Marksman|
+|mmgg|Medium MG Gunner|
+|mmgag|Medium MG Assistant Gunner|
+|hmgg|Heavy MG Gunner|
+|hmgag|Heavy MG Assistant Gunner|
+|matg|Medium AT Gunner|
+|matag|Medium AT Assistant Gunner|
+|hatg|Heavy AT Gunner|
+|hatag|Heavy AT Assistant Gunner|
+|mtrg|Mortar Gunner|
+|mtrag|Mortar Assistant Gunner|
+|msamg|Medium SAM Gunner|
+|msamag|Medium SAM Assistant Gunner|
+|hsamg|Heavy SAM Gunner|
+|hsamag|Heavy SAM Assistant Gunner|
+|sn|Sniper|
+|sp|Spotter|
+|vc|Vehicle Commander|
+|vg|Vehicle Gunner|
+|vd|Vehicle Driver|
+|pp|Helicopter Pilot|
+|pcc|Helicopter Crew Chief|
+|pc|Helicopter Crew|
+|eng|Engineer (Demo)|
+|engm|Engineer (Mines)|
+|uav|UAV Operator|
+|div|Diver|
+
+
+### Assign Gear Faction Names
+
+|Faction|Faction Names|
+|-|-|
+| NATO | "blu_f","nato" |
+| NATO Pacific| "blu_t_f","natopacific" |
+| Gendarmerie | "blu_gen_f" |
+| CSAT | "opf_f","csat" |
+| CSAT Pacific | "opf_t_f","csatpacific" |
+| AAF | "ind_f","aaf" |
+| FIA |"blu_g_f","opf_g_f","ind_g_f","fia" |
+| CTRG | "blu_ctrg_f","ctrg" |
+| Syndikat | "ind_c_f","syndikat" |
