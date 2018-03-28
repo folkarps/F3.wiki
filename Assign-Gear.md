@@ -9,7 +9,7 @@ The assign gear component allows for quick, faction-configurable assignment of e
 
 ## Usage
 
-Assignment of gear through assign gear is done through the f_fnc_assignGear function.
+Assignment of gear through Assign Gear is done through the f_fnc_assignGear function.
 
     [unit type, unit, (faction)] call f_fnc_assignGear;
 
@@ -17,9 +17,11 @@ For example, to equip a unit with rifleman gear, paste the following into their 
 
     ["r",this] call f_fnc_assignGear;
 
-Unit types are defined in the faction-specific assign gear files. However, most of these types are the same between all factions. A list of default classes can be found [below](#assign-gear-reference).
+Unit types are defined in the faction-specific assign gear files. However, most of these types are the same between all factions. A list of default classes can be found [below](#assign-gear-classes).
 
-The third parameter is an optional faction parameter. By default, assign gear will give a unit equipment based on its in-game faction. By including this third parameter, you can override this behavior, for example to give a CSAT rifleman NATO gear. Faction names can be found in f\assignGear\fn_assignGear.sqf, or you can find a list of default names [below](#assign-gear-reference).
+The third parameter is an optional faction parameter. By default, assign gear will give a unit equipment based on its in-game faction. By including this third parameter, you can override this behavior, for example to give a CSAT rifleman NATO gear. Faction names can be found in f\assignGear\fn_assignGear.sqf, or you can find a list of default names [below](#assign-gear-faction-names).
+
+    ["r",this,"csat"] call f_fnc_assignGear; // equip a unit specifically with CSAT rifleman gear
 
 In addition, in the mission parameters there is a loadout type option that can be used to swap between a standard faction loadout and a light faction loadout. The light loadouts typically feature lighter armor and lower ammo counts for a faster but weaker fighting force.
 
@@ -29,7 +31,7 @@ The equipment loadout for each faction is defined in a series of files in the f\
 
 ### Swapping Weapon/Equipment Types
 
-The easiest way to modify a faction's equipment is to change the kind of weapons, uniforms, and other equipment that they use. These are defined in each faction's main file (f_assignGear_factionname.sqf) as variables.
+The easiest way to modify a faction's equipment is to change the kind of weapons, uniforms, and other equipment that they use. These are defined in each faction's main file (f_assignGear_factionName.sqf) as variables.
 
 For example, let's say that we want to change NATO's primary rifle from the MX to the SPAR-16. To do this, we would look in f_assignGear_nato.sqf and find the block of code that defines the _rifle variable:
 
@@ -121,6 +123,37 @@ We can also add new code blocks to add custom classes to the file:
     case "gt":
     {
         _unit addMagazines [_grenade,20];
+    };
+
+### Assigning Loadouts to Factions
+
+The individual faction loadout files are associated with the actual in-game factions in f\fn_assignGear.sqf. By editing this file, it is possible to change the loadout file a faction uses, or even to add new factions to Assign Gear.
+
+For example, this block of code tells Assign Gear to give NATO gear to units from the NATO faction:
+
+    // GEAR: BLUFOR > NATO
+    // The following block of code executes only if the unit belongs to the NATO faction; it
+    // automatically includes a file which contains the appropriate equipment data.
+    
+    if (_faction in ["blu_f","nato"]) then {
+      #include "f_assignGear_nato.sqf"
+      // #include "f_assignGear_natoPacific.sqf" // Use NATO Pacific loadouts on NATO non-Pacific units (e.g. Folk ARPS 
+    Platoons)
+    };
+
+As you can see, there is an alternative reference here to the NATO Pacific files. By commenting out the first line and uncommenting the second, we can make it so the default western NATO units use NATO Pacific gear:
+
+    if (_faction in ["blu_f","nato"]) then {
+      //#include "f_assignGear_nato.sqf"
+      #include "f_assignGear_natoPacific.sqf" // Use NATO Pacific loadouts on NATO non-Pacific units (e.g. Folk ARPS 
+    Platoons)
+    };
+
+We can also add more factions to the if statement, or change the file used to one of our own. For example, this modification would tell Assign Gear to use a custom Assign Gear file (f_assignGear_mercs.sqf) for NATO, CSAT (opf_f), and IDAP (c_idap_f):
+
+    // GEAR: MERCENARIES!    
+    if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
+      //#include "f_assignGear_mercs.sqf"
     };
 
 ## Assign Gear Reference
