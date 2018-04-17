@@ -1,6 +1,7 @@
 * No script errors (enable "Show Script Errors" in the game launcher)
 * groupID and groupMarkers
     * all groups must have correct/working IDs and markers.
+    * Briefing/ORBAT must show correct names.
 * ending triggers should work
     * Or briefing should explain that admin has to end mission
 * Briefing
