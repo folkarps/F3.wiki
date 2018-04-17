@@ -1,3 +1,8 @@
+The purpose of this is to list common mistakes that were found during missiontesting and that should actively be checked during missiontesting.
+
+It also serves as a reference for missionmakers so that they can make sure their mission fulfills the requirements which makes acceptance more likely.
+
+* mission name conforms to our naming scheme.
 * No script errors (enable "Show Script Errors" in the game launcher)
 * groupID and groupMarkers
     * all groups must have correct/working IDs and markers.
