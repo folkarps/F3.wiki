@@ -8,7 +8,7 @@
 * [[Disable Thermals|Disable-Thermals]]
 * [[Dynamic View Distance|Dynamic-View-Distance]]
 * [[E & E Check|EandEcheck]]
-* [[Fire Team Member Markers|Fire-Team-Member-Team-Markers]]
+* [[Fire Team Member Markers|Fire-Team-Member-Markers]]
 * [[Group Markers|Group-Markers]]
 * [[Group Join|Group-Join]]
 * [[Map Click Teleport|Map-Click-Teleport]]
