@@ -153,7 +153,7 @@ We can also add more factions to the if statement, or change the file used to on
 
     // GEAR: MERCENARIES!    
     if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
-      //#include "f_assignGear_mercs.sqf"
+      #include "f_assignGear_mercs.sqf"
     };
 
 ## Assign Gear Reference
