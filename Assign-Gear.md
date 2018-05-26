@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | [f\\assignGear](../../tree/master/f/assignGear) |
+| File location | [f\\assignGear](../tree/master/f/assignGear) |
 | Enabled by default? | Yes |
 | Enable/Disable in | Object init |
 | Runs on | Server/Client |
