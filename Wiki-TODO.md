@@ -29,7 +29,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Disable Thermals|Disable-Thermals]] - DONE
 * [[Dynamic View Distance|Dynamic-View-Distance]] - DONE
 * [[E & E Check|EandEcheck]] - DONE
-* [[Fire Team Member Markers|Fire-Team-Member-Team-Markers]] - **NOT STARTED**
+* [[Fire Team Member Markers|Fire-Team-Member-Markers]] - DONE
 * [[Group Markers|Group-Markers]] - **NOT STARTED**
 * [[Group Join|Group-Join]] - DONE
 * [[Map Click Teleport|Map-Click-Teleport]] - DONE
