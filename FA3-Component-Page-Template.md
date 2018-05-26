@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | (link to file/directory) |
+| File location | [(name of file or directory)](address/of/file/or/directory) |
 | Enabled by default? | (Yes, no) |
 | Enable/Disable in | (init.sqf, description.ext, somewhere else) |
 | Runs on | (Server, client, server/client) |
