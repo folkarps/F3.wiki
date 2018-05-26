@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | [f\\assignGear\\f_assignGear_AI.sqf](../../blob/master/f/assignGear/f_assignGear_AI.sqf) |
+| File location | [f\\assignGear\\f_assignGear_AI.sqf](../blob/master/f/assignGear/f_assignGear_AI.sqf) |
 | Enabled by default? | No |
 | Enable/Disable in | init.sqf |
 | Runs on | Server |
