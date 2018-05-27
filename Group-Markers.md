@@ -72,8 +72,11 @@ Each setLocalGroupMarkers file is split up into several blocks of code, one for 
     // Markers seen by players in NATO, NATO (Pacific) & CTRG slots.
 
     if (_unitfaction in ["blu_f","blu_t_f","blu_ctrg_f"]) then {
+    
       ["GrpNATO_CO",_hq, "CO", "ColorYellow"] spawn f_fnc_localGroupMarker;
+    
       // lots of other function calls here
+    
     };
     
     // ====================================================================================
