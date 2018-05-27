@@ -30,7 +30,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Dynamic View Distance|Dynamic-View-Distance]] - DONE
 * [[E & E Check|EandEcheck]] - DONE
 * [[Fire Team Member Markers|Fire-Team-Member-Markers]] - DONE
-* [[Group Markers|Group-Markers]] - *IN PROGRESS*
+* [[Group Markers|Group-Markers]] - DONE
 * [[Group Join|Group-Join]] - DONE
 * [[Map Click Teleport|Map-Click-Teleport]] - DONE
 * [[Medical Support/Revive/whatever we're calling this|Medical]] - **NOT STARTED**
