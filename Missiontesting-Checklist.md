@@ -11,6 +11,7 @@ It also serves as a reference for missionmakers so that they can make sure their
     * Or briefing should explain that admin has to end mission
 * Briefing
     * no empty pages
+    * credits should (probably) mention the titles of any included music
 * Framework version needs to be up to date.
 * Gear makes sense (also vehicle gear)
 * Slotting:
