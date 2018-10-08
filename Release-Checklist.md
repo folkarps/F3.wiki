@@ -1,7 +1,7 @@
 - [ ] Test on dev!
-- [ ] Update version number in description.ext and README.md
+- [ ] Update version number in description.ext, README.md, and msision.sqm
 - [ ] Merge to master
-- [ ] Create draft release
+- [ ] Create draft release: Summarize all changes
 - [ ] Create and attach release template zip
       (+ Make sure the directory name only has one `.` directly before the map name)
 - [ ] Create and attach patch from last tag
