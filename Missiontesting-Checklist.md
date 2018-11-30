@@ -2,7 +2,7 @@ The purpose of this is to list common mistakes that were found during missiontes
 
 It also serves as a reference for missionmakers so that they can make sure their mission fulfills the requirements which makes acceptance more likely.
 
-* mission name conforms to our naming scheme.
+* mission name conforms to our naming scheme. Both the mission title and the file name. Additionally the FAMDB Name should be the same (apart from special characters,casing,...)
 * No script errors (enable "Show Script Errors" in the game launcher)
 * groupID and groupMarkers
     * all groups must have correct/working IDs and markers.
