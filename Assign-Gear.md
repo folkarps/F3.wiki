@@ -216,3 +216,8 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 | FIA |"blu_g_f","opf_g_f","ind_g_f","fia" |
 | CTRG | "blu_ctrg_f","ctrg" |
 | Syndikat | "ind_c_f","syndikat" |
+
+
+## Custom Textures and Factions
+
+A list of custom (hidden) textures can be found here: https://forums.bohemia.net/forums/topic/180646-list-of-all-hidden-texture-inits/
