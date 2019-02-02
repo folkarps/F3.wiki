@@ -220,4 +220,6 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 
 ## Custom Textures and Factions
 
+See this forum thread for custom assignGear Uniform Snippets: https://www.folkarps.com/forum/viewtopic.php?f=44&t=2265
+
 A list of custom (hidden) textures can be found here: https://forums.bohemia.net/forums/topic/180646-list-of-all-hidden-texture-inits/
