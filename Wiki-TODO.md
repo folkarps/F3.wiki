@@ -14,7 +14,7 @@ Remember to add pages to the sidebar when you're done!
 * Making a Cooperative Mission With F3 - **NOT STARTED**
 * Making an Adversarial Mission With F3 - **NOT STARTED**
 * Creating a New Faction With F3 Assign Gear - **NOT STARTED**
-* [[Pre-Upload Checklist|Pre-upload-checklist]] - *IN PROGRESS*
+* [[Pre-Upload Checklist|Pre-upload-checklist]] - *IN PROGRESS* (Could be merged with [[Missiontesting-Checklist]])
 
 **Tips**
 * Useful code snippets? - **NOT STARTED**
