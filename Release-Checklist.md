@@ -4,8 +4,6 @@
 - [ ] Create draft release: Summarize all changes
 - [ ] Create and attach release template zip
       (+ Make sure the directory name only has one `.` directly before the map name)
-- [ ] Create and attach patch from last tag
-- [ ] Create and attach manual patch zip
 - [ ] Release!
 - [ ] Update forum post (http://www.folkarps.com/forum/viewtopic.php?f=44&t=993)
 - [ ] Update FAMDB to support the new version
