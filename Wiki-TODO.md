@@ -21,7 +21,7 @@ Remember to add pages to the sidebar when you're done!
 * ASR AI Tweaks? (e.g. asr_ai3_main_radiorange) - **NOT STARTED**
 
 **FA3 Components**
-* [[Briefing|Briefing]] - **NOT STARTED**
+* [[Briefing|Briefing]] - DONE but check in case I missed something
 * [[Medical Support/Revive/whatever we're calling this|Medical]] - **NOT STARTED**
 * [[Nametags|Nametags]] - **NOT STARTED**
 * [[Assign Gear|Assign-Gear]] - *IN PROGRESS* (I forget why this isn't done - chozo)
