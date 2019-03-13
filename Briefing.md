@@ -17,7 +17,13 @@ Although it is possible to disable the Briefing component in init.sqf, this is n
 
 ### Formatting
 
-Some formatting tags can be used in the briefing text. The line break `<br/>` is an important one. You can also use `<marker name = 'mkr_variable_name'>text here</marker>` to create a marker link, which will move the map view to the appropriate marker when clicked. It's also possible to embed images, either included in your mission folder or from the vanilla Arma 3 assets, using `<img image = 'picture_filename.jpg'>`.
+Some formatting tags can be used in the briefing text. The line break `<br/>` is an important one. You can also use
+
+```<marker name = 'mkr_variable_name'>text here</marker>``` 
+
+to create a marker link, which will move the map view to the appropriate marker when clicked. It's also possible to embed images, either included in your mission folder or from the vanilla Arma 3 assets, using
+
+ ```<img image = 'picture_filename.jpg'>```
 
 ### Mission tab
 
@@ -42,6 +48,20 @@ The f_briefing_admin.sqf file creates an extra tab which can only be seen by the
 ### Loadout and ORBAT notes
 
 The Briefing component also includes modules which automatically generate briefing tabs showing the player's initial loadout, and the initial Order of Battle (ORBAT) for their side. These components function automatically and shouldn't really be touched.
+
+### Custom tabs
+
+You can add additional briefing tabs to your mission, in the faction briefing files.
+
+The start of a tab is marked by the following code:
+
+```_yourtabvariable = player createDiaryRecord ["diary", ["Your tab title","```
+
+and ended by this code:
+
+```"]];```
+
+Simply insert this code wherever you'd like it to appear in the order. Add it after "Situation" to appear at the top, or before "Administration" to appear at the bottom. Then, fill in the final set of quote marks with your tab contents. Remember to start with a line break.
 
 ## Tips
 
