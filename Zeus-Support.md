@@ -12,6 +12,10 @@ These functions are not a replacement for the in-editor modules and a dedicated 
 **Note**: All of these functions only work when run server-side. 
 Unless the person calling the function is hosting the mission on their own PC, they need to make use of the server-side execution in the Debug Console or `remoteExec` to ensure that it is run on the server. 
 
+**Note:** By default, all units that exist at the start of a mission are added to the zeus. This does not include any spawned units (e.g. via `createGarrison`)
+
+**Note:** Any spawned units will have their thermals disabled if the [[Disable-Thermals component|Disable-Thermals]] is enabled.
+
 ## Usage
 
 ### Designating a unit as curator
