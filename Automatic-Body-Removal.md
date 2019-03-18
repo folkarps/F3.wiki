@@ -50,6 +50,8 @@ wreckRemovalMinTime = 180; // Remove all wrecks that have existed longer than wr
 wreckRemovalMaxTime = 3600; // Maximum time a wreck can remain on the ground (if total number of wrecks is equal or under wreckLimit). 
 ```
 
+**Note**: For more information on modifying parameters see: https://community.bistudio.com/wiki/Arma_3_Mission_Parameters and https://community.bistudio.com/wiki/Description.ext
+
 ## Disabling
 
 Open the file `description.ext` and change the variable `corpseManagerMode` from `1` to `0`.
