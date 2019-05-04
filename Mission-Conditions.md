@@ -20,15 +20,15 @@ By default, the following time of day options are available:
 | 1 | Early Morning |
 | 2 | Morning |
 | 3 | Noon |
-| 4 | Afternoon (default) |
+| 4 | Afternoon |
 | 5 | Evening |
 | 6 | Dusk |
 | 7 | Night |
-| 8 | Use mission setting |
+| 8 | Use mission setting (default) |
 
 | Option | Weather |
 | --- | --- |
-| 0 | Clear (default) |
+| 0 | Clear |
 | 1 | Cloudy |
 | 2 | Mostly Cloudy |
 | 3 | Overcast |
@@ -37,7 +37,7 @@ By default, the following time of day options are available:
 | 6 | Light Rain |
 | 7 | Heavy Rain |
 | 8 | Storm |
-| 9 | Use mission setting |
+| 9 | Use mission setting (default) |
 
 | Option | Fog Override |
 | --- | --- |
@@ -63,7 +63,7 @@ Open the file description.ext, look for the following lines, and change the valu
 class f_param_timeOfDay
 {
 ...
- default = 4;
+ default = 8;
 ...
 };
 ```
@@ -74,7 +74,7 @@ class f_param_timeOfDay
 class f_param_weather
 {
 ...
- default = 0;
+ default = 9;
 ...
 };
 ```
