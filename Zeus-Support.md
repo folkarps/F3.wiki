@@ -77,4 +77,6 @@ This governs which objects already existing in the mission the curator can contr
 **Warning:** Putting the curator in control of a large amount of objects at once can lead to significant desync in MP-missions, especially if the curator shifts in and out of the zeus-mode. 
 
 ### Using Zeus in conjunction with F3 AI Skill Selector
-See [AI-Skill](AI-Skill#using-zeus-in-conjunction-with-f3-ai-skill-selector)
+
+F3 includes a component which automatically runs the AI Skill component on Zeus-placed units.
+See [AI-Skill](AI-Skill#using-zeus-in-conjunction-with-f3-ai-skill-selector) for more information.
