@@ -95,10 +95,6 @@ You can also use this for individual units by passing `[unitname]` instead.
 
 A curator created by `f_fnc_zeusInit` (such as through the Admin briefing will automatically detect if the AI Skill Selector is active and use it to set the skills of newly created units.
 
-To enable support for a **pre-placed ZEUS**, add the following line of code to the editor-placed game master module:
-```sqf
-this addEventHandler ['CuratorObjectPlaced',{{[_x] call f_fnc_setAISkill;} forEach crew(_this select 1)}];
-```
 Note: The skill-level for the unit's side needs to be set in the parameters and `f_setAISkill.sqf` needs to have run once. 
 
 ## Disabling the AI Skill Selector
