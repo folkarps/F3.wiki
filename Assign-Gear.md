@@ -177,16 +177,20 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 |dm|Designated Marksman|
 |mmgg|Medium MG Gunner|
 |mmgag|Medium MG Assistant Gunner|
+|mmgl|Medium MG Team Leader (3.5.1 and later)|
 |hmgg|Heavy MG Gunner|
 |hmgag|Heavy MG Assistant Gunner|
 |matg|Medium AT Gunner|
 |matag|Medium AT Assistant Gunner|
+|matl|Medium AT Team Leader (3.5.1 and later)|
 |hatg|Heavy AT Gunner|
 |hatag|Heavy AT Assistant Gunner|
+|hatl|Heavy AT Team Leader (3.5.1 and later)|
 |mtrg|Mortar Gunner|
 |mtrag|Mortar Assistant Gunner|
 |msamg|Medium SAM Gunner|
 |msamag|Medium SAM Assistant Gunner|
+|msaml|Medium SAM Team Leader (3.5.1 and later)|
 |hsamg|Heavy SAM Gunner|
 |hsamag|Heavy SAM Assistant Gunner|
 |sn|Sniper|
@@ -194,13 +198,16 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 |vc|Vehicle Commander|
 |vg|Vehicle Gunner|
 |vd|Vehicle Driver|
-|pp|Helicopter Pilot|
-|pcc|Helicopter Crew Chief|
+|jp|Jet Pilot (3.5.1 and later)|
+|pp|Helicopter Pilot (obsolete in 3.5.1 and later)|
+|pcc|Helicopter Crew Chief (obsolete in 3.5.1 and later)|
 |pc|Helicopter Crew|
 |eng|Engineer (Demo)|
 |engm|Engineer (Mines)|
 |uav|UAV Operator|
 |div|Diver|
+
+Note that Gendarmerie currently have non-standard classes. Refer to the Gendarmerie assignGear file.
 
 
 ### Assign Gear Faction Names
