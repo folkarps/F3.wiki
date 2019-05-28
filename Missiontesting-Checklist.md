@@ -18,3 +18,5 @@ It also serves as a reference for missionmakers so that they can make sure their
     * Parameters?
     * Description
     * Slots that require a DLC must be marked (unless a workaround script is used).
+* Default AI Skill makes sense:
+    * Low to Medium skill makes sense on most Tanoa missions
