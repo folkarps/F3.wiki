@@ -19,4 +19,4 @@ It also serves as a reference for missionmakers so that they can make sure their
     * Description
     * Slots that require a DLC must be marked (unless a workaround script is used).
 * Default AI Skill makes sense:
-    * Low to Medium skill makes sense on most jungle/Tanoa missions
+    * For jungle/Tanoa missions: "Low" to "Medium" skill usually makes more sense than "High"
