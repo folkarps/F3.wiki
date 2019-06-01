@@ -230,3 +230,5 @@ Note that Gendarmerie currently have non-standard classes. Refer to the Gendarme
 See this forum thread for custom assignGear Uniform Snippets: https://www.folkarps.com/forum/viewtopic.php?f=44&t=2265
 
 A list of custom (hidden) textures can be found here: https://forums.bohemia.net/forums/topic/180646-list-of-all-hidden-texture-inits/
+
+More: https://www.folkarps.com/forum/viewtopic.php?f=44&t=2492
