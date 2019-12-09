@@ -11,7 +11,7 @@ Remember to add pages to the sidebar when you're done!
 * [[Basic Mission Settings (In-Editor and in description.ext) (gamemode, number of players, loading screen) |Basic-Mission-Settings]] - **NOT STARTED**
 
 **Tutorials**
-* Making a Cooperative Mission With F3 - **NOT STARTED**
+* [[Making a Cooperative Mission With F3|Making-a-Cooperative-Mission-With-F3]] - *IN PROGRESS*
 * Making an Adversarial Mission With F3 - **NOT STARTED**
 * Creating a New Faction With F3 Assign Gear - **NOT STARTED**
 * [[Pre-Upload Checklist|Pre-upload-checklist]] - *IN PROGRESS* (Could be merged with [[Missiontesting-Checklist]])
