@@ -73,25 +73,23 @@ This more complex name will convey several bits of information to players and se
 
 You'll notice the use of spaces and special characters has been avoided, because these can sometimes create issues.
 
-The name of your mission must also be present in the mission.sqm file. Open the c14_cleared_v1.Altis folder, locate the mission.sqm file and open it with your text editor. Near the top of the mission.sqm file, look for this line:
+### Setting up the mission in Arma
 
-briefingName="F3";
-Change this line to read:
+Start Arma. Open the mission editor, select Altis as your map, select Open in the top left, and open your mission.
 
-briefingName="c14_cleared";
-In addition to the name, a mission should have a brief description. This helps players and server administrators when picking a mission to play, as it tells them something more about the mission. The next line in the mission.sqm file, should be:
+**NOTE:** If you can't find your mission, your mission folder might be in the wrong place.
 
-overviewText="*** Insert mission description here. ***";
-Your mission is the clearing of a village by infantry, so change this line to read:
+Before editing the mission yourself, you're going to set up some mission attributes. Start by opening the "General" menu item, under Attributes. Change the mission name to "fa3_c14_cleared_v1", the same as the mission folder name. Put your own name in as the mission author.
 
-overviewText="NATO squad clears CSAT infantry from a village";
-When you're finished, those lines should look like this:
+In addition to the name, a mission should have a brief description. This helps players and server administrators when picking a mission to play, as it tells them something more about the mission. Your mission is the clearing of a village by infantry, so on the same screen, set the description to "NATO squad clears CSAT infantry from a village".
+
+When you're finished, the screen should look like this:
 
 Tut img 51.png
 
-Now close the mission.sqm file. Congratulations, you've given your mission a name and description. Don't worry if you want to change these later on, you can always re-visit the steps in this section.
+Congratulations, you've given your mission a name and description. Don't worry if you want to change these later on, you can always re-visit the steps in this section.
 
-Configuring the mission header
+## Configuring the mission header
 It's good practice to let ArmA 3 know your mission's type and maximum number of players. This is done by editing some code in the description.ext file. In the c14_cleared_v1.Altis folder, locate the description.ext file and open it with your text editor. Near the top of the description.ext file, look for this line:
 
 // F3 - Mission Header
