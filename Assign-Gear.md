@@ -160,7 +160,7 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 
 ### Assign Gear Classes
 
-|Type|Description|
+|Class|Description|
 |-|-|
 |r|Rifleman|
 |car|Carbineer|
@@ -207,6 +207,23 @@ if (_faction in ["blu_f","nato","opf_f","csat","c_idap_f","idap"]) then {
 |uav|UAV Operator|
 |div|Diver|
 
+### Assign Gear Vehicle Classes
+
+|Class|Description|
+|-|-|
+|v_car|Car - 10 weapons, 50 cargo|
+|v_tr|Truck - 50 weapons, 200 cargo|
+|v_ifv|IFV - 10 weapons, 100 cargo|
+|v_tank|Tank|
+|v_helo_l|Air transport (Light)|
+|v_helo_m|Air transport (Medium)|
+|v_helo_h|Air transport (Heavy)|
+|v_helo_a|Attack helicopter|
+|v_jet|Jet|
+|crate_small|Fireteam-level supply crate|
+|crate_med|Squad-level supply crate|
+|crate_large|Platoon-level supply crate|
+
 Note that Gendarmerie currently have non-standard classes. Refer to the Gendarmerie assignGear file.
 
 
@@ -215,14 +232,20 @@ Note that Gendarmerie currently have non-standard classes. Refer to the Gendarme
 |Faction|Faction Names|
 |-|-|
 | NATO | "blu_f","nato" |
-| NATO Pacific| "blu_t_f","natopacific" |
+| NATO Pacific | "blu_t_f","natopacific" |
+| NATO Woodland* | "blu_w_f","natowoodland" |
 | Gendarmerie | "blu_gen_f" |
 | CSAT | "opf_f","csat" |
 | CSAT Pacific | "opf_t_f","csatpacific" |
+| Spetsnaz* | "opf_r_f","spetsnaz" |
 | AAF | "ind_f","aaf" |
+| LDF* | "ind_e_f","ldf" |
+| NPR (Nadbor People's Republic)* | "ind_l_f","npr" |
+| 3IFB (3rd International Fighting Brigade in the Name of Che Guevara)* | "3ifb" |
 | FIA |"blu_g_f","opf_g_f","ind_g_f","fia" |
 | CTRG | "blu_ctrg_f","ctrg" |
 | Syndikat | "ind_c_f","syndikat" |
+| * | 3.5.4 and later |
 
 
 ## Custom Textures and Factions
