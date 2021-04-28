@@ -45,9 +45,9 @@ This tab is for miscellaneous information and technical warnings the commander s
 
 The f_briefing_admin.sqf file creates an extra tab which can only be seen by the logged-in host. This includes a section for tips you'd like the host to be aware of, as well as controls for the host to activate endings and Safe Start. Anything you put in the Missionmaker Tips section should probably be duplicated on the mission's FAMDB entry, as hosts don't always read this section.
 
-### Loadout and ORBAT notes
+### Loadout, ORBAT notes, and Mission Conditions
 
-The Briefing component also includes modules which automatically generate briefing tabs showing the player's initial loadout, and the initial Order of Battle (ORBAT) for their side. These components function automatically and shouldn't really be touched.
+The Briefing component also includes modules which automatically generate briefing tabs showing the player's initial loadout, the starting weather and environmental conditions, and the initial Order of Battle (ORBAT) for their side. These components function automatically and shouldn't really be touched.
 
 ### Custom tabs
 
