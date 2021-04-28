@@ -36,7 +36,9 @@ The second parameter is the marker type, which defines the image used for the ma
 
 The third parameter is the text that is displayed next to the marker. Generally, this should be an abbreviation for the group name.
 
-The fourth and final parameter is the marker color, as defined by [Arma's marker system](https://community.bistudio.com/wiki/CfgMarkerColors_Arma_3#CfgMarkerColors). Generally, this looks something like the word "Color" plus a color name (eg `"ColorBrown"`).
+The fourth parameter is the marker color, as defined by [Arma's marker system](https://community.bistudio.com/wiki/CfgMarkerColors_Arma_3#CfgMarkerColors). Generally, this looks something like the word "Color" plus a color name (eg `"ColorBrown"`).
+
+The fifth parameter is the Group ID. This is used by the setGroupID component, but is stored in the unified groupData file along with the marker information. This parameter should be an alphanumeric string, e.g. "NATO CO -". It is displayed as the group's "callsign", in F3 nametags, the ORBAT notes briefing tab, and when a unit from that group sends a text message in side chat. This parameter should be left as an empty string ("") for unit specialist markers.
 
 You can call these functions from anywhere, not just in the default config files. For example, you could have group markers spawn based on a trigger instead of at the start of the mission. When you invoke thse functions, make sure to `spawn` them. If you `call` them, they will not work.
 
@@ -45,77 +47,60 @@ You can call these functions from anywhere, not just in the default config files
 Below are some examples. Most of these are using the marker variables defined in the default configs; if you use these functions outside of those configs, use the actual marker types instead.
 
       // default marker for the CO group
-      ["GrpNATO_CO",_hq, "CO", "ColorYellow"] spawn f_fnc_localGroupMarker;
+      ["GrpNATO_CO",_hq, "CO", "ColorYellow", "NATO CO -"] spawn f_fnc_localGroupMarker;
 
       // modified marker for the Deputy Commander group
-      // The marker will now use a support image, say 21C (2nd in Command) instead of DC, and be colored grey instead of yellow
-      ["GrpNATO_DC",_sup, "21C", "ColorGrey"] spawn f_fnc_localGroupMarker; group
+      // The marker will now use a support image, say 2IC (2nd in Command) instead of DC, and be colored grey instead of yellow
+      ["GrpNATO_DC",_sup, "2IC", "ColorGrey", "NATO 2IC -"] spawn f_fnc_localGroupMarker; group
       
       // custom marker for the NATO JTAC unit
-      ["UnitNATO_CO_JTAC", _rec, "JTAC", "ColorRed"] spawn f_fnc_localSpecialistMarker;
+      ["UnitNATO_CO_JTAC", _rec, "JTAC", "ColorRed", ""] spawn f_fnc_localSpecialistMarker;
       
       // group marker for a custom IDAP group.
-      ["IdapGroup", _med, "Survivors", "ColorCIV"] spawn f_fnc_localGroupMarker;
+      ["IdapGroup", _med, "Survivors", "ColorCIV", "IDAP Survivors -"] spawn f_fnc_localGroupMarker;
     
       // custom marker for our own VIP unit, using an unusual marker type
-      ["myVIP", "loc_Church", "VIP", "ColorWhite"] spawn f_fnc_localSpecialistMarker;
+      ["myVIP", "loc_Church", "VIP", "ColorWhite", ""] spawn f_fnc_localSpecialistMarker;
 
 Remember, use `f_fnc_localGroupMarker` for groups and `f_fnc_localSpecialistMarker` for units. If you use the wrong function, the marker will not work properly.
 
 ## Changing the Default Config
 
-The F3 template comes with group markers for the default groups included in the mission file. These default configs are defined in three files in `f\groupMarkers`: `f_setLocalGroupMarkers_Blufor.sqf`, `f_setLocalGroupMarkers_Opfor.sqf`, and `f_setLocalGroupMarkers_Indfor.sqf`. Each file defines group markers for factions of one of the three main sides. There is nothing special about these files; they are only split up by side to keep things organized.
+The F3 template comes with group markers for the default groups included in the mission file. These default configs are defined in a unified file in `f\groupMarkers`: `fn_groupData.sqf`. This file defines group markers for all factions, split into one section for markers visible to each faction.
 
-Each setLocalGroupMarkers file is split up into several blocks of code, one for each faction:
+The faction marker set to display to the player is determined in `f_setLocalGroupMarkers.sqf`, which then refers to the arrays defined `fn_groupData.sqf`. `f_setLocalGroupMarkers.sqf` can detect the player's faction based on both vanilla faction names and F3's readable faction aliases.
 
-    // MARKERS: BLUFOR > NATO
-    // Markers seen by players in NATO, NATO (Pacific) & CTRG slots.
+    // Markers seen by players in NATO, NATO (Pacific), & NATO (Woodland) slots.
 
-    if (_unitfaction in ["blu_f","blu_t_f","blu_ctrg_f"]) then {
+    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f"]) then {
     
-      ["GrpNATO_CO",_hq, "CO", "ColorYellow"] spawn f_fnc_localGroupMarker;
-    
-      // lots of other function calls here
+      _groups = f_var_groupData_blufor_nato;
     
     };
     
     // ====================================================================================
 
-The simplest change we can make here is to add, remove, or modify group marker function calls to change the markers in a mission:
-
-    if (_unitfaction in ["blu_f","blu_t_f","blu_ctrg_f"]) then {
-    
-      // let's make some changes to our CO marker
-      ["GrpNATO_CO",_hq, "PTCO", "ColorPink"] spawn f_fnc_localGroupMarker;
-
-      // and add a custom group
-      ["GrpSurvivors", _ft, "Survivors", "ColorGreen" spawn f_fnc_localGroupMarker;
-    
-    };
-
-We can also make changes to the `if` statement. This statement is what prevents players from seeing markers from other factions, as it will prevent the marker code from running if the player is not part of the correct faction. We can change this if condition to allow more factions to see specific markers, or even add our own conditions:
+We can make changes to the `if` statement. This statement is what prevents players from seeing markers from other factions, as it will prevent the marker code from running if the player is not part of the correct faction. We can change this if condition to make factions use different marker sets, or add new factions such as Global Mobilization factions.
 
     // let's change it so blu_g_f (FIA) can see NATO markers
     // let's also make it so markers are only generated if the mission starts after noon
     
-    if (_unitfaction in ["blu_f","blu_g_f"] && (dayTime > 12) then {
+    if (_unitfaction in ["blu_f","blu_g_f"]) then {
     
-      // marker function calls...
+      _groups = f_var_groupData_blufor_nato;
     
     };
 
-We can also remove the if statement entirely to show markers to players of all factions. This is the easiest way of doing so in missions where multiple factions cooperate.
+We can also use a special combined array that F3 automatically generates to show all marker sets to a faction.
 
     // MARKERS: BLUFOR > NATO
-    // Markers seen by players in NATO, NATO (Pacific) & CTRG slots.
+    // Markers seen by players in NATO, NATO (Pacific) & NATO (Woodland) slots.
 
-    if (_unitfaction in ["blu_f","blu_t_f","blu_ctrg_f"]) then { // delete this line
+    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f"]) then {
     
-      ["GrpNATO_CO",_hq, "CO", "ColorYellow"] spawn f_fnc_localGroupMarker;
+      _groups = f_var_groupData_all;
     
-      // lots of other function calls here
-    
-    }; // don't forget to delete this too
+    };
     
     // ====================================================================================
 
@@ -137,6 +122,7 @@ We can also remove the if statement entirely to show markers to players of all f
 |_hel| Helicopter|
 |_pla| Plane |
 |_art| Artillery|
+|_aa | AA|
 |_med| Medic|
 |_uav| UAV |
 
