@@ -23,12 +23,12 @@ In terms of configuration, the Group Marker component consists of two parts, the
 
 Group markers can be created using one of two functions. `f_fnc_localGroupMarker` creates markers for groups, while `f_fnc_localSpecialistMarker` creates markers for individual units. These two functions have the same format:
 
-    [unit or group, marker type, marker text, marker color] spawn f_fnc_functionName;
+    [unit or group, marker type, marker text, marker color, group ID] spawn f_fnc_functionName;
 
 For example:
 
-    ["GrpAAF_CO",_hq, "CO", "ColorYellow"] spawn f_fnc_localGroupMarker;
-    ["UnitAAF_CO_M",_med, "COM", "ColorBlack"] spawn f_fnc_localSpecialistMarker;
+    ["GrpAAF_CO",_hq, "CO", "ColorYellow","AAF CO -"] spawn f_fnc_localGroupMarker;
+    ["UnitAAF_CO_M",_med, "COM", "ColorBlack",""] spawn f_fnc_localSpecialistMarker;
 
 The first parameter is the name of the group or unit as a string. This is the variable name, which can be found and set by double clicking on the unit or group in the editor. Do not use the Role Description or Callsign by accident; these will not work.
 
