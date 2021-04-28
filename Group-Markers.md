@@ -72,7 +72,7 @@ The faction marker set to display to the player is determined in `f_setLocalGrou
 
     // Markers seen by players in NATO, NATO (Pacific), & NATO (Woodland) slots.
 
-    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f"]) then {
+    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f","nato","natopacific","natowoodland"]) then {
     
       _groups = f_var_groupData_blufor_nato;
     
@@ -83,9 +83,8 @@ The faction marker set to display to the player is determined in `f_setLocalGrou
 We can make changes to the `if` statement. This statement is what prevents players from seeing markers from other factions, as it will prevent the marker code from running if the player is not part of the correct faction. We can change this if condition to make factions use different marker sets, or add new factions such as Global Mobilization factions.
 
     // let's change it so blu_g_f (FIA) can see NATO markers
-    // let's also make it so markers are only generated if the mission starts after noon
     
-    if (_unitfaction in ["blu_f","blu_g_f"]) then {
+    if (_unitfaction in ["blu_f","nato","blu_g_f","fia"]) then {
     
       _groups = f_var_groupData_blufor_nato;
     
@@ -96,7 +95,7 @@ We can also use a special combined array that F3 automatically generates to show
     // MARKERS: BLUFOR > NATO
     // Markers seen by players in NATO, NATO (Pacific) & NATO (Woodland) slots.
 
-    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f"]) then {
+    if (_unitfaction in ["blu_f","blu_t_f","blu_w_f","nato","natopacific","natowoodland"]) then {
     
       _groups = f_var_groupData_all;
     
