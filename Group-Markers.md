@@ -66,9 +66,9 @@ Remember, use `f_fnc_localGroupMarker` for groups and `f_fnc_localSpecialistMark
 
 ## Changing the Default Config
 
-The F3 template comes with group markers for the default groups included in the mission file. These default configs are defined in a unified file in `f\groupMarkers`: `fn_groupData.sqf`. This file defines group markers for all factions, split into one section for markers visible to each faction.
+The F3 template comes with group markers for the default groups included in the mission file. These default configs are defined in a unified file in `f\groupMarkers`: `fn_groupData.sqf`. This file defines group markers for all factions, split into one section for markers visible to each faction. Notice that the group data in this file does not include the function calls. For all groups mentioned in `fn_groupData.sqf`, the functions are automatically called when the defined arrays are passed on to `f_setLocalGroupMarkers.sqf`.
 
-The faction marker set to display to the player is determined in `f_setLocalGroupMarkers.sqf`, which then refers to the arrays defined `fn_groupData.sqf`. `f_setLocalGroupMarkers.sqf` can detect the player's faction based on both vanilla faction names and F3's readable faction aliases.
+The faction marker set to display to the player is determined in `f_setLocalGroupMarkers.sqf`, which then refers to the arrays defined in `fn_groupData.sqf`. `f_setLocalGroupMarkers.sqf` can detect the player's faction based on both vanilla faction names and F3's readable faction aliases.
 
     // Markers seen by players in NATO, NATO (Pacific), & NATO (Woodland) slots.
 
