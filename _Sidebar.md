@@ -25,6 +25,10 @@
 * [[Spectator|Spectator]]
 * [[Zeus Support|Zeus-Support]]
 
+### For Missionmakers
+
+* [[Naming a mission|Naming-a-Mission]]
+
 ### Dev Stuff
 
 * [[Wiki Progress|Wiki-TODO]]
