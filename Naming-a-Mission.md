@@ -49,6 +49,7 @@ Internal names of BI and CDLC maps:
 | Weferlingen (Winter) | .gm_weferlingen_winter |
 | Cam Lao Nam | .Cam_Lao_Nam |
 | Gabreta | .Stozec |
+| Khe Sanh | .vn_khe_sanh |
 
 
 ### Examples
