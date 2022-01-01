@@ -14,8 +14,8 @@ By default, the following AI skill options are available for each side:
 |Option | AI Skill |  Corresponding skill value in-game |
 |-|-|-|
 | 0     | Super | 1.0 |
-| **1** | **High** _(default)_ | 0.7 |
-| 2     | Medium | 0.6 |
+| 1 | High | 0.7 |
+| **2**     | **Medium** _(default)_ | 0.6 |
 | 3     | Low | 0.5 |
 
 ### Sub-skill values
@@ -24,10 +24,10 @@ The default skill values affect every sub-skill of a unit. To view the default v
 
 ```sqf
 f_var_skillSet = [
-	0.55, // aimingAccuracy
-	0.6,  // aimingShake
-	0.6,  // aimingSpeed
-	0.7,  // spotDistance
+	0.45, // aimingAccuracy
+	0.5,  // aimingShake
+	0.5,  // aimingSpeed
+	0.65,  // spotDistance
 	0.7,  // spotTime
 	1.2,  // courage
 	2,    // reloadSpeed
