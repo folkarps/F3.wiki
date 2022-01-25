@@ -1,6 +1,6 @@
 When creating an F3 mission for Folk ARPS, there are certain naming standards that should be followed.
 
-These standards apply to two instances of the mission name: the name of the mission folder, which will become the PBO name, and the name in the Mission Attributes in the in-game Editor (this name is displayed in the slotting screen). In other instances such as description.ext, just use the title in plain text.
+These standards apply to two instances of the mission name: the name of the mission folder, which will become the PBO name, and the name in the Mission Attributes in the in-game Editor (this name is displayed in the slotting screen). In other instances such as `description.ext`, just use the title in plain text.
 
 The mission name always begins with `fa3`. The remainder consists of three parts: the slotting code, the title, and the version number. The parts are separated by single underscores.
 
