@@ -32,6 +32,8 @@ The version number indicates which version of the mission this is. It's importan
 
 For intermediate test versions that will only be used on the test server, you can use the format `v1t1`, `v1t2`, `v2t1`, etc. in order to avoid "wasting" a version number on experimental changes. However, the version transferred to main should always have a full number.
 
+_Note: new versions of missions should always have a new number. Versions with the same number can become confused._
+
 ### Folder Name: Map Name
 
 In the folder name specifically (not the name in the Editor Attributes) you must include the internal name of the map the mission is set on, so the game knows what's up. This is common to all Arma 3 missions. The map name is added at the end of the folder name, with a period followed by the name. Note that the internal map name is not always the same as the displayed name.
