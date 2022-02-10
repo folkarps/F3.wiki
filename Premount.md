@@ -17,7 +17,7 @@ For example, to mount `MyGroup1` and `MyGroup2` into `MyTruck1` you would use th
 
 Alternatively you could also have a Game Logic object, which is [synchronized](https://community.bistudio.com/wiki/synchronizedObjects) with `MyTruck1`, and has the following code in its init field:
 ```sqf
-[[synchronizedObjects this],["MyGroup1","MyGroup2"]] call f_fnc_mountGroups;  
+[synchronizedObjects this,["MyGroup1","MyGroup2"]] call f_fnc_mountGroups;  
 ```
 
 ### Disabling the component
