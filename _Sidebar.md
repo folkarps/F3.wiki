@@ -29,6 +29,9 @@
 
 * [[Naming a mission|Naming-a-Mission]]
 
+### HowTos
+* [[HowTo Update a mission from FA3.5.6 to FA3.5.7|HowTo-Update-a-mission-from-FA3.5.6-to-FA3.5.7]]
+
 ### Dev Stuff
 
 * [[Wiki Progress|Wiki-TODO]]
