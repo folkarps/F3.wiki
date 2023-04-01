@@ -1,6 +1,6 @@
 How to update a FA3.5.6 mission to FA3.5.7. Note this guide assumes you used the release version of FA3.5.6, not any intermediate version e.g. added in-dev radio system. If you did use an intermediate version this guide can still be used but don't follow it blindly!
 
-For this guide you'll need to download the release zip from [TODO link]
+For this guide you'll need to download the release zip from [the release page](https://github.com/folkarps/F3/releases/tag/3.5.7) (the "release-template" file)
 
 # `f` files
 
