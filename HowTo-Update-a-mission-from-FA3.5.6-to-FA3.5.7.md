@@ -13,10 +13,10 @@ This is only applicable if you've made no customisations to assignGear. If you h
 1. Copy/replace `f/briefing/fn_createBriefing.sqf` from the release zip
 
 ## CasCap
-1. Copy/replace `f/briefing/fn_createBriefing.sqf` from the release zip
+1. Copy/replace `f/casualtiesCap/f_CasualtiesCapCheck.sqf` from the release zip
 
 ## disableThermals
-1. Copy/replace `f/briefing/fn_createBriefing.sqf` from the release zip
+1. Copy/replace `f/disableThermals/fn_disableThermals.sqf` from the release zip
 
 ## functions.hpp
 1. Copy/replace `f/functions.hpp` from the release zip
