@@ -36,7 +36,7 @@ This is only applicable if you've made no customisations to assignGear. If you h
 1. Copy `f/brakeOverride` from the release zip
 2. Copy `f/fcs` from the release zip
 3. Copy `f/radio` from the release zip
-4. Copy `f/skulls from the release zip
+4. Copy `f/skulls` from the release zip
 
 # Configuration files
 
@@ -65,7 +65,7 @@ class CfgSounds
 		default = 11;
 	};
 ```
-4. Find `class f_param_timeOfDay` then the `};` on it's owe line (~L#223) after that. Add the following:
+4. Find `class f_param_timeOfDay` then the `};` on it's own line (~L#223) after that. Add the following:
 ```
 	class f_param_timeOfYear
 	{
