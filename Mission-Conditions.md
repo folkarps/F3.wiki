@@ -37,7 +37,9 @@ By default, the following time of day options are available:
 | 6 | Light Rain |
 | 7 | Heavy Rain |
 | 8 | Storm |
-| 9 | Use mission setting (default) |
+| 9 | Light Snow |
+| 10 | Heavy Snow |
+| 11 | Use mission setting (default) |
 
 | Option | Fog Override |
 | --- | --- |
