@@ -1,6 +1,6 @@
 |||
 | --- | --- |
-| File location | [f\fcs\fn_fcsInit.sqf](../blob/master/f/groupJoin/f_groupJoinAction.sqf) |
+| File location | [f\fcs\fn_fcsInit.sqf](../blob/master/f/fcs/fn_fcsInit.sqf) |
 | Enabled by default? | No |
 | Enable/Disable in | init.sqf |
 | Runs on | client |
