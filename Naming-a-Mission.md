@@ -52,6 +52,9 @@ Internal names of BI and CDLC maps:
 | Cam Lao Nam | .Cam_Lao_Nam |
 | Gabreta | .Stozec |
 | Khe Sanh | .vn_khe_sanh |
+| Normandy | .spe_normandy |
+| Sefrou-Ramal | .SefrouRamal |
+| The Bra | .vn_the_bra |
 
 
 ### Examples
