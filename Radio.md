@@ -38,7 +38,7 @@ You can specify these properties for each channel:
 2. Colour (ARRAY of 4 NUMBERS): the channel colour displayed in the UI (RGBA).
 3. List (ARRAY of STRINGS): the list of units, vehicles, and equipment that will have access to the channel. These can be the unit or vehicle's variable name, or the classname of the unit, vehicle, or equipment item. `typeOf` comparison is used for classnames. Strings are not case-sensitive.
 
-Any type of inventory item or equipment can be used as a radio item. Note that //which// item of a given type you have is not tracked, either by the game or by the radio system. This check is based purely on classname.
+Any type of inventory item or equipment can be used as a radio item. Note that _which_ item of a given type you have is not tracked, either by the game or by the radio system. This check is based purely on classname.
 
 ## Object-specific access
 Units and vehicles can be given individual access to a channel by setting a variable on them.
