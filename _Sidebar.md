@@ -18,6 +18,7 @@
 * [[Multiplayer Ending Controller|Multiplayer-Ending-Controller]]
 * [[Nametags|Nametags]]
 * [[Premount|Premount]]
+* [[Radio|Radio]]
 * [[Remove Body|Automatic-Body-Removal]]
 * [[Safe Start|Safe-Start]]
 * [[Group ID|Group-ID]]
